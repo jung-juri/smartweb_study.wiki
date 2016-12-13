@@ -1,6 +1,6 @@
 
 ***
-* [HTML]()
-* [CSS]()
-* [JavaScript]()
-* [JQuery]()
+* [HTML](HTML)
+* [CSS](CSS)
+* [JavaScript](JavaScript)
+* [JQuery](JavaScript)
