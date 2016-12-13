@@ -1,6 +1,6 @@
 
 ***
-* [HTML](html)
-* CSS
-* JavaScript
-* JQuery
+* [HTML]
+* [CSS]
+* [JavaScript]
+* [JQuery]
