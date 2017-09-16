@@ -1,1 +1,1 @@
-Welcome to the smartweb_study wiki!
+[[HTML부터 Jquery까지]]
