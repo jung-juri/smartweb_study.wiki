@@ -1,5 +1,3 @@
-> [[Home]]<Br/>
-> [[HTML]]
 # DOM이란?
 문서 객체 모델(The Document Object Model, DOM)은 HTML, XML 문서의 프로그래밍 interface이다.
 DOM은 문서의 구조화된 표현(structured representation)을 제공하며 프로그래밍 언어가 DOM 구조에 접근할 수 있는 방법을 제공하여
